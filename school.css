@@ -1,0 +1,21 @@
+.school-section{display:grid;gap:18px}
+.school-section .page-title{margin:0}
+.school-source-note{font-size:14px;max-width:90ch;margin:0;color:var(--muted)}
+.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.school-card{padding:24px;min-width:0}
+.school-card h2{font-size:clamp(1.25rem,2.7vw,1.65rem);margin:0 0 16px}
+.school-card h3{margin:20px 0 10px}
+.school-card p{line-height:1.75}
+.school-facts{margin:0;display:grid;gap:4px}
+.school-facts dt{color:var(--navy);font-size:14px;font-weight:bold;margin-top:12px}
+.school-facts dt:first-child{margin-top:0}
+.school-facts dd{margin:0;padding:0 0 12px;color:var(--muted);overflow-wrap:anywhere;border-bottom:1px solid var(--line)}
+.school-facts dd:last-child{padding-bottom:0;border-bottom:0}
+.school-facts a{color:var(--blue)}
+.school-card ul{margin:0 0 16px;line-height:1.65}
+.school-card ul:last-child{margin-bottom:0}
+.school-addresses{list-style:none;padding-left:0}
+.school-addresses li{padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.school-addresses li:last-child{border:0;padding-bottom:0}
+.school-schedule{margin-bottom:18px}
+@media(max-width:760px){.school-grid{grid-template-columns:minmax(0,1fr);gap:14px}.school-card{padding:18px}.school-section{gap:14px}}

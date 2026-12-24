@@ -1,0 +1,22 @@
+/* Document galleries */
+.content-section > .gallery-section{margin-top:32px}
+.gallery-section h2{margin-bottom:16px}
+.award-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.award-card{min-width:0;display:flex;flex-direction:column;gap:0;align-items:stretch}
+.award-card a{display:grid;place-items:center;min-height:220px;cursor:zoom-in;padding:8px;background:#edf3fa}
+.award-card img{width:auto;height:auto;max-width:100%;max-height:230px;object-fit:contain;transition:opacity .15s}
+.award-card a:hover img{opacity:.83}
+.award-card figcaption{font-size:15px;line-height:1.45;color:var(--navy);font-weight:600;overflow-wrap:anywhere}
+.award-card a:focus-visible,.award-viewer button:focus-visible{outline:3px solid #2272c4;outline-offset:3px}
+.award-viewer{padding:0;border:1px solid #b6c8df;border-radius:16px;width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);background:#fff;color:var(--navy);overflow:auto}
+.award-viewer::backdrop{background:rgba(7,20,45,.85)}
+.award-viewer .viewer-top,.award-viewer .viewer-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px}
+.award-viewer .viewer-stage{display:grid;place-items:center;background:#e8eef5;padding:12px;min-height:180px}
+.award-viewer .viewer-image{display:block;width:min(520px,100%);height:auto;max-width:100%;max-height:65vh;object-fit:contain;transform:none;margin:0;border-radius:0}
+.award-viewer .viewer-caption{margin:0;padding:16px;text-align:center;font-weight:600}
+.award-viewer button{font:inherit;background:#edf3fa;border:1px solid #c8d6e5;border-radius:8px;color:var(--navy);padding:10px 14px;cursor:pointer;min-height:44px}
+.award-viewer button:hover{background:#dce8f8}
+.award-viewer button:disabled{opacity:.45;cursor:default}
+@media(max-width:600px){.award-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.award-card{padding:8px}.award-card a{min-height:145px;padding:4px}.award-card figcaption{font-size:14px}.award-viewer .viewer-top,.award-viewer .viewer-bottom{padding:10px}.award-viewer button{padding:9px 10px}}
+@media(max-width:330px){.award-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.award-card img{transition:none}}
